@@ -13,21 +13,21 @@
   },
   "arguments": {
     "execute": {
-      "url": "https://YOUR_DOMAIN/execute",
+      "url": "https://sfmc-whatsapp-dnd-production.up.railway.app/execute",
       "useJwt": false
     }
   },
   "configurationArguments": {
     "save": {
-      "url": "https://YOUR_DOMAIN/save",
+      "url": "https://sfmc-whatsapp-dnd-production.up.railway.app/save",
       "useJwt": false
     },
     "validate": {
-      "url": "https://YOUR_DOMAIN/validate",
+      "url": "https://sfmc-whatsapp-dnd-production.up.railway.app/validate",
       "useJwt": false
     },
     "publish": {
-      "url": "https://YOUR_DOMAIN/publish",
+      "url": "https://sfmc-whatsapp-dnd-production.up.railway.app/publish",
       "useJwt": false
     }
   },
