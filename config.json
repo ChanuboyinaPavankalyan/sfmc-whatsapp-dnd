@@ -1,0 +1,40 @@
+{
+  "workflowApiVersion": "1.1",
+  "metaData": {
+    "icon": "icon.png",
+    "category": "custom"
+  },
+  "type": "REST",
+  "lang": {
+    "en-US": {
+      "name": "WhatsApp DND Check",
+      "description": "Send WhatsApp only during local allowed hours"
+    }
+  },
+  "arguments": {
+    "execute": {
+      "url": "https://YOUR_DOMAIN/execute",
+      "useJwt": false
+    }
+  },
+  "configurationArguments": {
+    "save": {
+      "url": "https://YOUR_DOMAIN/save",
+      "useJwt": false
+    },
+    "validate": {
+      "url": "https://YOUR_DOMAIN/validate",
+      "useJwt": false
+    },
+    "publish": {
+      "url": "https://YOUR_DOMAIN/publish",
+      "useJwt": false
+    }
+  },
+  "userInterfaces": {
+    "configModal": {
+      "height": 200,
+      "width": 400
+    }
+  }
+}
