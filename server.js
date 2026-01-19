@@ -1,11 +1,15 @@
 const express = require("express");
 const bodyParser = require("body-parser");
+const path = require("path");
 const execute = require("./execute");
 
 const app = express();
 app.use(bodyParser.json());
 
-// ✅ REQUIRED ROOT ENDPOINT
+// ✅ Serve index.html for SFMC config UI
+app.use(express.static(path.join(__dirname)));
+
+// ✅ Root health check
 app.get("/", (req, res) => {
   res.status(200).send("SFMC WhatsApp DND Activity is running");
 });

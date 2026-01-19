@@ -32,9 +32,10 @@
     }
   },
   "userInterfaces": {
-    "configModal": {
-      "height": 200,
-      "width": 400
+  "configModal": {
+    "height": 200,
+    "width": 400,
+    "url": "/index.html"
     }
   }
 }
